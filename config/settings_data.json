@@ -9,18 +9,6 @@
  */
 {
   "current": {
-    "blocks": {
-      "6279071938380501511": {
-        "type": "shopify://apps/powerful-form-builder/blocks/app-embed/e4bcb1eb-35b2-42e6-bc37-bfe0e1542c9d",
-        "disabled": true,
-        "settings": {}
-      },
-      "855628211100114053": {
-        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
-        "disabled": false,
-        "settings": {}
-      }
-    },
     "section_spacing": "tight",
     "subheading_border_radius": 0,
     "button_border_radius": 6,
@@ -86,6 +74,7 @@
     "campaign_pages": "black-month,sengeudsalg",
     "campaign_light_scheme_threshold": 250,
     "campaign_heading_style": "none",
+    "campaign_badge_enabled": true,
     "page_full_width": false,
     "page_width": 1400,
     "section_color_transition": true,
@@ -110,6 +99,18 @@
     "ribbon_color_6": "#d9d9d9",
     "ribbon_text_color_6": "#000000",
     "content_for_index": [],
+    "blocks": {
+      "6279071938380501511": {
+        "type": "shopify://apps/powerful-form-builder/blocks/app-embed/e4bcb1eb-35b2-42e6-bc37-bfe0e1542c9d",
+        "disabled": true,
+        "settings": {}
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      }
+    },
     "color_schemes": {
       "scheme-1": {
         "settings": {
@@ -865,4 +866,3 @@
     }
   }
 }
-
