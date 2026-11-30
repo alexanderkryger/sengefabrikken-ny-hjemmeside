@@ -31,7 +31,6 @@
         "message-1",
         "message-2"
       ],
-      "disabled": true,
       "settings": {
         "color_scheme": "scheme-6",
         "enable_sticky": false,
@@ -43,6 +42,7 @@
     },
     "countdown_condensed_7cgNhF": {
       "type": "countdown-condensed",
+      "disabled": true,
       "name": "t:sections.countdown_timer.name",
       "settings": {
         "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
