@@ -115,7 +115,7 @@
               "name": "t:blocks.button.name",
               "settings": {
                 "text": "Se alle favoritter her",
-                "url": "shopify://pages/black-month",
+                "url": "shopify://pages/sengeudsalg",
                 "open_in_new_tab": false,
                 "style": "solid",
                 "background": "#fddc7a",
