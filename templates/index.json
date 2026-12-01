@@ -46,7 +46,7 @@
                 "open_in_new_tab": false,
                 "style": "solid",
                 "background": "#151515",
-                "text_color": "#FFDC7A"
+                "text_color": "#ffdc7a"
               },
               "blocks": {}
             }
@@ -69,6 +69,7 @@
       "block_order": [
         "slideshow_video_slide_8GghKm"
       ],
+      "disabled": true,
       "settings": {
         "use_page_width": false,
         "color_scheme": "",
@@ -141,7 +142,6 @@
       "block_order": [
         "slideshow_video_slide_kXD9eW"
       ],
-      "disabled": true,
       "settings": {
         "use_page_width": false,
         "color_scheme": "",
