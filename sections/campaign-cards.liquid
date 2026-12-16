@@ -49,10 +49,6 @@ The cards scroll horizontally on mobile and tablet, and are shown side by side (
   ------------------------------------------------------------------------------------------------------------------------
   {%- endcomment -%}
 
-  {%- if section.settings.color_scheme != blank -%}
-    <div class="color-scheme color-scheme--{{ section.settings.color_scheme.id }}">
-  {%- endif -%}
-
   <div class="{% unless section.settings.remove_vertical_spacing %}section-spacing{% endunless %}">
     <div class="container">
       <div class="section-stack">
@@ -136,10 +132,6 @@ The cards scroll horizontally on mobile and tablet, and are shown side by side (
       </div>
     </div>
   </div>
-
-  {%- if section.settings.color_scheme != blank -%}
-    </div>
-  {%- endif -%}
 {%- endif -%}
 
 {% schema %}
@@ -152,12 +144,6 @@ The cards scroll horizontally on mobile and tablet, and are shown side by side (
     "groups": ["header", "custom.overlay"]
   },
   "settings": [
-    {
-      "type": "color_scheme",
-      "id": "color_scheme",
-      "label": "Farveskema",
-      "info": "Sektionens baggrund. Lad feltet stå tomt for sidens baggrund."
-    },
     {
       "type": "header",
       "content": "Overskrift"

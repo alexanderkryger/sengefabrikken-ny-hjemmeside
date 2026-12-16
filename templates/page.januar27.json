@@ -66,7 +66,7 @@
       ],
       "name": "Produktnavigation",
       "settings": {
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "",
         "bg": "",
         "lcl": "",
         "lclh": "",
@@ -181,7 +181,7 @@
         "use_page_width": true,
         "page_width_color_scheme": "",
         "remove_page_width_spacing": true,
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "",
         "scrolling_speed": 0.1,
         "scroll_direction": "start-to-end",
         "section_rotation": 0,
@@ -217,7 +217,7 @@
         "use_page_width": true,
         "page_width_color_scheme": "",
         "remove_page_width_spacing": true,
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "",
         "scrolling_speed": 0.1,
         "scroll_direction": "end-to-start",
         "section_rotation": 0,
@@ -239,7 +239,7 @@
           "settings": {
             "label": "Fordele",
             "brand": "Sengefabrikken",
-            "title": "Januar 2027",
+            "title": "Black Month",
             "ribbon": "GRATIS GAVER",
             "title_background": "#252525",
             "title_text_color": "",
@@ -290,8 +290,7 @@
         "card_background": "#0f0f0f",
         "tab_background": "#0f0f0f",
         "border_color": "#c69a3f",
-        "cover_text_color": "#0f0f0f",
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede"
+        "cover_text_color": "#0f0f0f"
       }
     },
     "gift_banner_gnPqdP": {
@@ -326,7 +325,7 @@
         "hide_image_on_mobile": false,
         "border_radius": 12,
         "remove_vertical_spacing": false,
-        "background": "#3d3d3d",
+        "background": "#353535",
         "text_color": "#ffffff",
         "accent_color": "#f4a63a",
         "accent_text_color": "#2f1300"
@@ -355,7 +354,7 @@
       },
       "name": "Sengefabrikken produkter",
       "settings": {
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "scheme-1",
         "custom_id": "kontinentalseng",
         "product_list": [
           "fabrikkens-komfort-kontinental-sand-180x200-cm",
@@ -380,7 +379,7 @@
         "sengefabrikken_split_KEwTJ9": {
           "type": "sengefabrikken_split",
           "settings": {
-            "color_scheme": "scheme-kampagne-3d3d3d",
+            "color_scheme": "scheme-8",
             "media_position": "right",
             "image": "shopify://shop_images/haniwood.jpg",
             "autoplay": false,
@@ -431,7 +430,7 @@
       },
       "name": "Sengefabrikken produkter",
       "settings": {
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "scheme-1",
         "custom_id": "elevationsseng",
         "product_list": [
           "fabrikkens-trykaflastende-elevation-sand-180x200-cm",
@@ -452,7 +451,7 @@
       "type": "trustpilot-reviews",
       "name": "Trustpilot anmeldelser",
       "settings": {
-        "color_scheme": "scheme-kampagne-3d3d3d",
+        "color_scheme": "scheme-5",
         "heading_size": "h4",
         "score_suffix": "på Trustpilot",
         "count_prefix": "Baseret på",
@@ -487,7 +486,7 @@
       },
       "name": "Sengefabrikken produkter",
       "settings": {
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "scheme-1",
         "custom_id": "boxmadras",
         "product_list": [
           "fabrikkens-komfort-box-sand-140x200-cm",
@@ -563,7 +562,7 @@
       },
       "name": "Sengefabrikken produkter",
       "settings": {
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "scheme-1",
         "custom_id": "topmadras",
         "product_list": [
           "komfort-topmadras-90x200-cm",
@@ -603,7 +602,7 @@
       },
       "name": "Sengefabrikken produkter",
       "settings": {
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "scheme-1",
         "custom_id": "tilbehoer",
         "product_list": [
           "dundynen-140x200-cm",
@@ -625,7 +624,7 @@
         "multi_column_column_wcnqWB": {
           "type": "_multi-column-column",
           "settings": {
-            "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+            "color_scheme": "scheme-5",
             "text_alignment": "left"
           },
           "blocks": {
@@ -659,7 +658,7 @@
         "multi_column_column_pTawnx": {
           "type": "_multi-column-column",
           "settings": {
-            "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+            "color_scheme": "scheme-5",
             "text_alignment": "left"
           },
           "blocks": {
@@ -693,7 +692,7 @@
         "multi_column_column_3fmy6c": {
           "type": "_multi-column-column",
           "settings": {
-            "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+            "color_scheme": "scheme-5",
             "text_alignment": "left"
           },
           "blocks": {
@@ -727,7 +726,7 @@
         "multi_column_column_bbX3Jt": {
           "type": "_multi-column-column",
           "settings": {
-            "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+            "color_scheme": "scheme-5",
             "text_alignment": "left"
           },
           "blocks": {
@@ -761,7 +760,7 @@
         "multi_column_column_MtUEC8": {
           "type": "_multi-column-column",
           "settings": {
-            "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+            "color_scheme": "scheme-5",
             "text_alignment": "left"
           },
           "blocks": {
@@ -819,7 +818,7 @@
       ],
       "name": "t:sections.multi_column.name",
       "settings": {
-        "color_scheme": "scheme-kampagne-3d3d3d",
+        "color_scheme": "scheme-5",
         "show_internal_borders": false,
         "add_horizontal_spacing": true,
         "add_top_spacing": true,
@@ -907,7 +906,7 @@
       ],
       "name": "t:sections.faq.name",
       "settings": {
-        "color_scheme": "scheme-f9cf78c5-9231-4df6-8731-70f748998ede",
+        "color_scheme": "scheme-5",
         "use_page_width": true,
         "custom_id": "",
         "layout": "split",
