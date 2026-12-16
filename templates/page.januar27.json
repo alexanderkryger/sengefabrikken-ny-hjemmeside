@@ -94,6 +94,28 @@
             "overlay_opacity": 20
           },
           "blocks": {
+            "campaign_logo_XRPj9w": {
+              "type": "campaign-logo",
+              "name": "Kampagnelogo",
+              "settings": {
+                "ribbon": "Gratis gave",
+                "title": "Black Month",
+                "brand": "Sengefabrikken",
+                "title_size": 46,
+                "mobile_title_size": 40,
+                "font_weight": "700",
+                "ribbon_rotation": -2,
+                "border_radius": 10,
+                "plate_background": "#0f0f0f",
+                "title_gradient": true,
+                "title_text_color": "#d4ad55",
+                "ribbon_gradient": true,
+                "ribbon_background": "#d4ad55",
+                "ribbon_text_color": "#0f0f0f",
+                "brand_text_color": "#ffffff"
+              },
+              "blocks": {}
+            },
             "logo_GWxdmr": {
               "type": "logo",
               "name": "Logo",
@@ -106,6 +128,7 @@
             }
           },
           "block_order": [
+            "campaign_logo_XRPj9w",
             "logo_GWxdmr"
           ]
         },
