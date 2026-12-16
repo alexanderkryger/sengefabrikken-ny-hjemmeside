@@ -5,6 +5,7 @@
   --campaign-logo-gold: linear-gradient(168deg, #7a4f14 0%, #b8862b 14%, #e8c25c 28%, #fbe9a6 38%, #fff6d4 43%, #f3d373 50%, #c9972f 62%, #93661c 74%, #d3a94a 88%, #86591a 100%);
   --campaign-logo-ribbon-gold: linear-gradient(100deg, #8a6420 0%, #d4ad55 22%, #f6e3a1 50%, #d4ad55 78%, #8a6420 100%);
   font-size: var(--campaign-logo-mobile-title-size);
+  font-weight: var(--campaign-logo-font-weight);
   text-align: center;
   justify-items: center;
   width: max-content;
@@ -30,7 +31,7 @@
 }
 
 .campaign-logo__ribbon {
-  background: var(--campaign-logo-ribbon-background, var(--campaign-logo-ribbon-gold));
+  background: var(--campaign-logo-ribbon-background);
   color: var(--campaign-logo-ribbon-text-color);
   border-radius: calc(var(--campaign-logo-border-radius) * .5);
   box-shadow: 0 2px 0 rgb(0 0 0 / .35);
@@ -42,25 +43,31 @@
   position: absolute;
   inset-block-start: 0;
   inset-inline-start: 50%;
-  transform: translate(-50%, -55%);
+  transform: translate(-50%, -55%) rotate(var(--campaign-logo-ribbon-rotation, 0deg));
+}
+
+.campaign-logo--ribbon-gradient .campaign-logo__ribbon {
+  background: var(--campaign-logo-ribbon-gold);
+}
+
+/* The heading class sets the weight of the theme headings, the weight setting of the block wins over it */
+.campaign-logo :is(.campaign-logo__ribbon, .campaign-logo__title, .campaign-logo__brand) {
+  font-weight: inherit;
 }
 
 .campaign-logo__title {
-  background: var(--campaign-logo-gold);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 1px 0 rgb(0 0 0 / .45));
+  color: var(--campaign-logo-title-color);
   text-transform: uppercase;
   font-size: 1em;
   line-height: 1.05;
 }
 
-/* A chosen color replaces the gold */
-.campaign-logo[style*="--campaign-logo-title-color"] .campaign-logo__title {
-  background: none;
-  color: var(--campaign-logo-title-color);
-  filter: none;
+.campaign-logo--title-gradient .campaign-logo__title {
+  background: var(--campaign-logo-gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgb(0 0 0 / .45));
 }
 
 .campaign-logo__brand {
