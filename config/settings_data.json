@@ -366,6 +366,23 @@
           "input_background": "#ffffff",
           "input_text_color": "#2f1300"
         }
+      },
+      "scheme-kampagne-3d3d3d": {
+        "settings": {
+          "text_color": "#f6f6f6",
+          "background": "#3d3d3d",
+          "background_gradient": "",
+          "secondary_background": "#f1eeeb",
+          "primary_button_background": "#f6f6f6",
+          "primary_button_text_color": "#252525",
+          "subheading_background": "",
+          "subheading_border_color": "",
+          "subheading_text_color": "#2f1300",
+          "heading_highlight_accent_color": "#650621",
+          "heading_highlight_text_color": "#ffffff",
+          "input_background": "#ffffff",
+          "input_text_color": "#2f1300"
+        }
       }
     }
   },
