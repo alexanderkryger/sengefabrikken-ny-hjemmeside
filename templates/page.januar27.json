@@ -99,7 +99,7 @@
               "name": "Kampagnelogo",
               "settings": {
                 "ribbon": "Gratis gave",
-                "title": "Black Month",
+                "title": "JANUAR 2027",
                 "brand": "Sengefabrikken",
                 "title_size": 46,
                 "mobile_title_size": 28,
@@ -119,6 +119,7 @@
             "logo_GWxdmr": {
               "type": "logo",
               "name": "Logo",
+              "disabled": true,
               "settings": {
                 "logo": "shopify://shop_images/black26_logo.png",
                 "logo_width": 400,
