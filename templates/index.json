@@ -27,13 +27,25 @@
             "overlay_opacity": 20
           },
           "blocks": {
-            "logo_hNU9tj": {
-              "type": "logo",
-              "name": "Logo",
+            "campaign_logo_JQjKBn": {
+              "type": "campaign-logo",
+              "name": "Kampagnelogo",
               "settings": {
-                "logo": "shopify://shop_images/black26_logo.png",
-                "logo_width": 400,
-                "mobile_logo_width": 300
+                "ribbon": "Gratis gave",
+                "title": "JANAUR 2027",
+                "brand": "Sengefabrikken",
+                "title_size": 52,
+                "mobile_title_size": 36,
+                "font_weight": "700",
+                "ribbon_rotation": -2,
+                "border_radius": 10,
+                "plate_background": "#0f0f0f",
+                "title_gradient": true,
+                "title_text_color": "#d4ad55",
+                "ribbon_gradient": true,
+                "ribbon_background": "#d4ad55",
+                "ribbon_text_color": "#0f0f0f",
+                "brand_text_color": "#ffffff"
               },
               "blocks": {}
             },
@@ -42,7 +54,7 @@
               "name": "t:blocks.button.name",
               "settings": {
                 "text": "Se alle favoritter her",
-                "url": "shopify://pages/black-month",
+                "url": "shopify://pages/januarudsalg",
                 "open_in_new_tab": false,
                 "style": "solid",
                 "background": "#151515",
@@ -52,7 +64,7 @@
             }
           },
           "block_order": [
-            "logo_hNU9tj",
+            "campaign_logo_JQjKBn",
             "button_pBNrTP"
           ]
         },
@@ -69,7 +81,6 @@
       "block_order": [
         "slideshow_video_slide_8GghKm"
       ],
-      "disabled": true,
       "settings": {
         "use_page_width": false,
         "color_scheme": "",
@@ -142,6 +153,7 @@
       "block_order": [
         "slideshow_video_slide_kXD9eW"
       ],
+      "disabled": true,
       "settings": {
         "use_page_width": false,
         "color_scheme": "",
